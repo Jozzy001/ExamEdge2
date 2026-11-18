@@ -237,10 +237,10 @@ const STUDY_GUIDES = {
       {
         heading: "What are Idioms?",
         type: "text",
-        content: "Idioms are phrases whose meaning cannot be understood from the individual words. 'Kick the bucket' does not mean literally kicking a bucket — it means to die. Post-UTME tests whether you know the true meaning of common idioms."
+        content: "Idioms are phrases whose meaning cannot be understood from the individual words. 'Kick the bucket' does not mean literally kicking a bucket — it means to die. JAMB and Post-UTME test whether you know the true meaning of common idioms."
       },
       {
-        heading: "Must-Know Idioms for Post-UTME",
+        heading: "Must-Know Idioms for JAMB and Post-UTME",
         type: "cards",
         items: [
           { title: "When the chips are down", body: "When a situation becomes critical or difficult — at a crisis point." },
@@ -288,7 +288,7 @@ const STUDY_GUIDES = {
       {
         heading: "What is Word Stress?",
         type: "text",
-        content: "Word stress means pronouncing one syllable of a word with more force than the others. Every English word has a stressed syllable. Post-UTME asks you to identify words with the same or different stress patterns."
+        content: "Word stress means pronouncing one syllable of a word with more force than the others. Every English word has a stressed syllable. JAMB and Post-UTME ask you to identify words with the same or different stress patterns."
       },
       {
         heading: "How to Mark Stress",
@@ -307,7 +307,7 @@ const STUDY_GUIDES = {
         ]
       },
       {
-        heading: "Common Stress Patterns in Post-UTME",
+        heading: "Common Stress Patterns in JAMB and Post-UTME",
         type: "cards",
         items: [
           { title: "1st syllable stress (●oo)", body: "calendar, blackboard, suffer, madam, comment, happy" },
@@ -397,7 +397,7 @@ const STUDY_GUIDES = {
       {
         heading: "Two Main Operations",
         type: "text",
-        content: "Calculus has two branches: Differentiation (finding the rate of change/gradient) and Integration (finding area under a curve). Both topics are tested in UNIBEN Post-UTME."
+        content: "Calculus has two branches: Differentiation (finding the rate of change/gradient) and Integration (finding area under a curve). Both topics are tested in JAMB and UNIBEN Post-UTME."
       },
       {
         heading: "Differentiation Rules",
@@ -431,7 +431,7 @@ const STUDY_GUIDES = {
       {
         heading: "Quick Tip",
         type: "tip",
-        content: "Always add + C (constant of integration) for indefinite integrals. Forgetting C is one of the most common errors in Post-UTME."
+        content: "Always add + C (constant of integration) for indefinite integrals. Forgetting C is one of the most common errors in JAMB and Post-UTME."
       },
       {
         heading: "Formula & Tricks Vault",
@@ -629,7 +629,7 @@ const STUDY_GUIDES = {
     icon: "🔢", estimatedTime: "3 min read",
     sections: [
       { heading: "What This Topic Covers", type: "text",
-        content: "Number bases, indices (powers), fractions, percentages, and standard form. These appear in almost every UNIBEN Post-UTME paper." },
+        content: "Number bases, indices (powers), fractions, percentages, and standard form. These appear in almost every JAMB and UNIBEN Post-UTME paper." },
       { heading: "Base Conversion", type: "cards", items: [
         { title: "Any base to Base 10", body: "Multiply each digit by base^(position) and add. 241 in base 5 = 2x25 + 4x5 + 1 = 71 in base 10." },
         { title: "Base 10 to any base", body: "Divide repeatedly by target base, read remainders bottom to top. 71 divided by 8: 71=8r7, 8=1r0, 1=0r1, read up: 107 in base 8. RECURRING!" },
@@ -996,7 +996,7 @@ const STUDY_GUIDES = {
         "Try x = 1, -1, 2, -2 first — these are the most common roots in exam questions."
       ]},
       { heading: "Quick Tip", type: "tip",
-        content: "Always try x = 1 and x = -1 first when hunting for factors. These work surprisingly often in Post-UTME questions and save a lot of time." },
+        content: "Always try x = 1 and x = -1 first when hunting for factors. These work surprisingly often in JAMB and Post-UTME questions and save a lot of time." },
       {
         heading: "Formula & Tricks Vault",
         type: "maths_vault",
@@ -3025,8 +3025,8 @@ const STUDY_GUIDES = {
   },
   "UNIBEN History": {
     subject: "Current Affairs",
-    summary: "University of Benin founded 1970. Started as Institute of Technology 1970. Full university status 1971. Located in Benin City, Edo State. Known for Medicine, Law, Engineering faculties. Post-UTME exam for admission. Cut-off marks vary by faculty.",
-    keyPoints: ["Founded: 1970 as Institute of Technology", "University status: 1971", "Location: Benin City, Edo State", "Known for Medicine, Law, Engineering", "Post-UTME determines admission alongside JAMB"]
+    summary: "University of Benin founded 1970. Started as Institute of Technology 1970. Full university status 1971. Located in Benin City, Edo State. Known for Medicine, Law, Engineering faculties. JAMB UTME and Post-UTME exams for admission. Cut-off marks vary by faculty.",
+    keyPoints: ["Founded: 1970 as Institute of Technology", "University status: 1971", "Location: Benin City, Edo State", "Known for Medicine, Law, Engineering", "JAMB and Post-UTME together determine admission"]
   },
 
   "Nutrition": {
